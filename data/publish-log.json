@@ -305,6 +305,20 @@
       "slug": "weihnachtsfeier-indoor-saal-ohne-tanzflaeche-dj",
       "category": "firmenfeier",
       "pr": 26
+    },
+    {
+      "at": "2026-11-30T08:55:10.993Z",
+      "type": "draft",
+      "slot": "generate-2026-11-30",
+      "title": "Weihnachtslieder auf der Tanzfläche: Wann Klassiker zünden und wann sie die Stimmung kippen",
+      "slug": "weihnachtslieder-auf-der-tanzflaeche-klassiker-dosieren",
+      "category": "musik",
+      "attempts": 1,
+      "usage": {
+        "steps": 1,
+        "inputTokens": 6,
+        "outputTokens": 8785
+      }
     }
   ]
 }

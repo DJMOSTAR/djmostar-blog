@@ -526,8 +526,9 @@
         "Weihnachtsfeier",
         "Musik"
       ],
-      "status": "planned",
-      "addedAt": "2026-11-26"
+      "status": "draft",
+      "addedAt": "2026-11-26",
+      "slug": "weihnachtslieder-auf-der-tanzflaeche-klassiker-dosieren"
     },
     {
       "title": "Musik für die Hochzeitstorte und andere Programmpunkte: Der Soundtrack zwischen den Tanzrunden",

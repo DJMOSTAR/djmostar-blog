@@ -55,6 +55,13 @@
       "primaryKeyword": "Weihnachtsfeier indoor",
       "category": "firmenfeier",
       "status": "published"
+    },
+    {
+      "title": "Weihnachtslieder auf der Tanzfläche: Wann Klassiker zünden und wann sie die Stimmung kippen",
+      "slug": "weihnachtslieder-auf-der-tanzflaeche-klassiker-dosieren",
+      "primaryKeyword": "Weihnachtslieder auf der Tanzfläche",
+      "category": "musik",
+      "status": "draft"
     }
   ]
 }
