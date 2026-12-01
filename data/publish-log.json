@@ -319,6 +319,15 @@
         "inputTokens": 6,
         "outputTokens": 8785
       }
+    },
+    {
+      "at": "2026-12-01T09:49:30.239Z",
+      "type": "published",
+      "slot": "publish-2026-12-01",
+      "title": "Weihnachtslieder auf der Tanzfläche: Wann Klassiker zünden und wann sie die Stimmung kippen",
+      "slug": "weihnachtslieder-auf-der-tanzflaeche-klassiker-dosieren",
+      "category": "musik",
+      "pr": 28
     }
   ]
 }
