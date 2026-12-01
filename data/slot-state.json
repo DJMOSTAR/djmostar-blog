@@ -109,6 +109,16 @@
       "status": "done",
       "result": "draft",
       "progress": null
+    },
+    "publish-2026-12-01": {
+      "status": "dispatched",
+      "firstAt": "2026-12-01T09:48:53.121Z",
+      "retries": 0
+    },
+    "report-2026-12": {
+      "status": "dispatched",
+      "firstAt": "2026-12-01T09:48:53.121Z",
+      "retries": 0
     }
   }
 }
