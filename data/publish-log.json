@@ -328,6 +328,32 @@
       "slug": "weihnachtslieder-auf-der-tanzflaeche-klassiker-dosieren",
       "category": "musik",
       "pr": 28
+    },
+    {
+      "at": "2026-12-03T08:40:18.591Z",
+      "type": "draft",
+      "slot": "generate-2026-12-03",
+      "title": "Eröffnungstanz Song finden: So passt er zu euch, auch ohne Tanzkurs",
+      "slug": "eroeffnungstanz-song-finden-ohne-tanzkurs",
+      "category": "hochzeit",
+      "attempts": 2,
+      "usage": {
+        "steps": 2,
+        "inputTokens": 14,
+        "outputTokens": 14062
+      }
+    },
+    {
+      "at": "2026-12-03T08:40:18.591Z",
+      "type": "retries",
+      "slot": "generate-2026-12-03",
+      "outcome": "passed",
+      "attempts": 2,
+      "failedAttempts": 1,
+      "stepRetries": 0,
+      "reasons": [
+        "Bild KpzGmDvzhS4 ist nicht im Text platziert"
+      ]
     }
   ]
 }

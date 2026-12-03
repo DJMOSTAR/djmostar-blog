@@ -107,8 +107,9 @@
         "Eröffnungstanz",
         "Musik"
       ],
-      "status": "planned",
-      "angle": "Entscheidungshilfe für Paare, inklusive Ideen für alle, die nicht gern im Mittelpunkt tanzen."
+      "status": "draft",
+      "angle": "Entscheidungshilfe für Paare, inklusive Ideen für alle, die nicht gern im Mittelpunkt tanzen.",
+      "slug": "eroeffnungstanz-song-finden-ohne-tanzkurs"
     },
     {
       "title": "Geburtstag in Hamburg: Playlist oder DJ? Woran ihr merkt, was eure Party braucht",

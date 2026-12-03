@@ -122,9 +122,11 @@
       "retries": 0
     },
     "generate-2026-12-03": {
-      "status": "dispatched",
       "firstAt": "2026-12-03T08:37:55.593Z",
-      "retries": 0
+      "retries": 0,
+      "status": "done",
+      "result": "draft",
+      "progress": null
     }
   }
 }

@@ -62,6 +62,13 @@
       "primaryKeyword": "Weihnachtslieder auf der Tanzfläche",
       "category": "musik",
       "status": "published"
+    },
+    {
+      "title": "Eröffnungstanz Song finden: So passt er zu euch, auch ohne Tanzkurs",
+      "slug": "eroeffnungstanz-song-finden-ohne-tanzkurs",
+      "primaryKeyword": "Eröffnungstanz Song",
+      "category": "hochzeit",
+      "status": "draft"
     }
   ]
 }
