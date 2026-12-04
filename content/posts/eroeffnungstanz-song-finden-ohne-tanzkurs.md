@@ -11,7 +11,7 @@ tags:
   - Musik
   - Eröffnungstanz
   - Gästewünsche
-date: '2026-12-03'
+date: 2026-12-04
 primaryKeyword: Eröffnungstanz Song
 secondaryKeywords:
   - Eröffnungstanz Hochzeit Lieder
