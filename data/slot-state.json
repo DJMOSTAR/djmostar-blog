@@ -133,6 +133,11 @@
       "retries": 0,
       "status": "done",
       "result": "published"
+    },
+    "generate-2026-12-07": {
+      "status": "dispatched",
+      "firstAt": "2026-12-07T13:12:18.423Z",
+      "retries": 0
     }
   }
 }
