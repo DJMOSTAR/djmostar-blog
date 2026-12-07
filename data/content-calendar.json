@@ -242,8 +242,9 @@
         "Musik",
         "Planung"
       ],
-      "status": "planned",
-      "addedAt": "2026-11-14"
+      "status": "draft",
+      "addedAt": "2026-11-14",
+      "slug": "discofox-oder-langsamer-walzer-eroeffnungstanz-vergleich"
     },
     {
       "title": "Hochzeitstanz mit den Gästen: Ideen, die Tanzmuffel mitreißen",

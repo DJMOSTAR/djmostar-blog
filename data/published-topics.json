@@ -69,6 +69,13 @@
       "primaryKeyword": "Eröffnungstanz Song",
       "category": "hochzeit",
       "status": "published"
+    },
+    {
+      "title": "Discofox oder langsamer Walzer? Der ehrliche Vergleich für euren Eröffnungstanz",
+      "slug": "discofox-oder-langsamer-walzer-eroeffnungstanz-vergleich",
+      "primaryKeyword": "Discofox oder langsamer Walzer",
+      "category": "hochzeit",
+      "status": "draft"
     }
   ]
 }

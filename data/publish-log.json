@@ -363,6 +363,20 @@
       "slug": "eroeffnungstanz-song-finden-ohne-tanzkurs",
       "category": "hochzeit",
       "pr": 31
+    },
+    {
+      "at": "2026-12-07T13:14:11.980Z",
+      "type": "draft",
+      "slot": "generate-2026-12-07",
+      "title": "Discofox oder langsamer Walzer? Der ehrliche Vergleich für euren Eröffnungstanz",
+      "slug": "discofox-oder-langsamer-walzer-eroeffnungstanz-vergleich",
+      "category": "hochzeit",
+      "attempts": 1,
+      "usage": {
+        "steps": 1,
+        "inputTokens": 6,
+        "outputTokens": 8971
+      }
     }
   ]
 }
