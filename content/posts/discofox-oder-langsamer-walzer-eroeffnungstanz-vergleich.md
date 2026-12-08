@@ -11,7 +11,7 @@ tags:
   - Musik
   - Eröffnungstanz
   - Hamburg
-date: '2026-12-07'
+date: 2026-12-08
 primaryKeyword: Discofox oder langsamer Walzer
 secondaryKeywords:
   - Eröffnungstanz Hochzeit Discofox
