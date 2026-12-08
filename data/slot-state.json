@@ -140,6 +140,11 @@
       "status": "done",
       "result": "draft",
       "progress": null
+    },
+    "publish-2026-12-08": {
+      "status": "dispatched",
+      "firstAt": "2026-12-08T14:17:44.015Z",
+      "retries": 0
     }
   }
 }
