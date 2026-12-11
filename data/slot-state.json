@@ -148,9 +148,10 @@
       "result": "published"
     },
     "publish-2026-12-11": {
-      "status": "dispatched",
       "firstAt": "2026-12-11T12:00:14.377Z",
-      "retries": 0
+      "retries": 0,
+      "status": "done",
+      "result": "nothing-to-publish"
     }
   }
 }
