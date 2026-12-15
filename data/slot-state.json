@@ -154,9 +154,10 @@
       "result": "nothing-to-publish"
     },
     "publish-2026-12-15": {
-      "status": "dispatched",
       "firstAt": "2026-12-15T13:52:31.646Z",
-      "retries": 0
+      "retries": 0,
+      "status": "done",
+      "result": "nothing-to-publish"
     }
   }
 }
