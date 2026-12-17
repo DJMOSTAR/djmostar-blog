@@ -76,6 +76,13 @@
       "primaryKeyword": "Discofox oder langsamer Walzer",
       "category": "hochzeit",
       "status": "published"
+    },
+    {
+      "title": "Hochzeitstanz mit den Gästen: Ideen, die Tanzmuffel mitreißen",
+      "slug": "hochzeitstanz-mit-den-gaesten-ideen-tanzmuffel",
+      "primaryKeyword": "Hochzeitstanz mit den Gästen",
+      "category": "hochzeit",
+      "status": "draft"
     }
   ]
 }

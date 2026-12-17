@@ -266,8 +266,9 @@
         "Gästewünsche",
         "Musik"
       ],
-      "status": "planned",
-      "addedAt": "2026-11-14"
+      "status": "draft",
+      "addedAt": "2026-11-14",
+      "slug": "hochzeitstanz-mit-den-gaesten-ideen-tanzmuffel"
     },
     {
       "title": "Musik für die Hochzeit: Standesamt, Kirche, Feier – was passt wo?",

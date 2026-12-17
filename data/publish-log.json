@@ -386,6 +386,20 @@
       "slug": "discofox-oder-langsamer-walzer-eroeffnungstanz-vergleich",
       "category": "hochzeit",
       "pr": 33
+    },
+    {
+      "at": "2026-12-17T12:57:26.090Z",
+      "type": "draft",
+      "slot": "generate-2026-12-17",
+      "title": "Hochzeitstanz mit den Gästen: Ideen, die Tanzmuffel mitreißen",
+      "slug": "hochzeitstanz-mit-den-gaesten-ideen-tanzmuffel",
+      "category": "hochzeit",
+      "attempts": 1,
+      "usage": {
+        "steps": 1,
+        "inputTokens": 6,
+        "outputTokens": 8937
+      }
     }
   ]
 }
