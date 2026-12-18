@@ -11,7 +11,7 @@ tags:
   - Eröffnungstanz
   - Musik
   - Hamburg
-date: '2026-12-17'
+date: 2026-12-18
 primaryKeyword: Hochzeitstanz mit den Gästen
 secondaryKeywords:
   - hochzeitstanz ideen gäste
