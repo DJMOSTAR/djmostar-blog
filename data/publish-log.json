@@ -409,6 +409,22 @@
       "slug": "hochzeitstanz-mit-den-gaesten-ideen-tanzmuffel",
       "category": "hochzeit",
       "pr": 35
+    },
+    {
+      "at": "2026-12-21T15:03:24.621Z",
+      "type": "retries",
+      "slot": "generate-2026-12-21",
+      "outcome": "stopped",
+      "attempts": 0,
+      "failedAttempts": 0,
+      "stepRetries": 0,
+      "reasons": []
+    },
+    {
+      "at": "2026-12-21T15:03:24.622Z",
+      "type": "stopped",
+      "slot": "generate-2026-12-21",
+      "kind": "auth"
     }
   ]
 }
