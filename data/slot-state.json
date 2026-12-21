@@ -171,6 +171,11 @@
       "retries": 0,
       "status": "done",
       "result": "published"
+    },
+    "generate-2026-12-21": {
+      "status": "dispatched",
+      "firstAt": "2026-12-21T15:02:49.812Z",
+      "retries": 0
     }
   }
 }
