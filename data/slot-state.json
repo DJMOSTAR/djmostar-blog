@@ -180,9 +180,10 @@
       "progress": null
     },
     "publish-2026-12-22": {
-      "status": "dispatched",
       "firstAt": "2026-12-22T11:29:34.011Z",
-      "retries": 0
+      "retries": 0,
+      "status": "done",
+      "result": "nothing-to-publish"
     }
   }
 }
