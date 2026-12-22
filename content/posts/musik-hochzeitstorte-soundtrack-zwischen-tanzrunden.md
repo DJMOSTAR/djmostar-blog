@@ -11,7 +11,7 @@ tags:
   - Planung
   - Eröffnungstanz
   - Hamburg
-date: '2026-12-22'
+date: 2026-12-22
 primaryKeyword: Musik für die Hochzeitstorte
 secondaryKeywords:
   - musik hochzeitstorte anschneiden
