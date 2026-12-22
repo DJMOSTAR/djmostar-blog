@@ -83,6 +83,13 @@
       "primaryKeyword": "Hochzeitstanz mit den Gästen",
       "category": "hochzeit",
       "status": "published"
+    },
+    {
+      "title": "Musik für die Hochzeitstorte: Der Soundtrack zwischen den Tanzrunden",
+      "slug": "musik-hochzeitstorte-soundtrack-zwischen-tanzrunden",
+      "primaryKeyword": "Musik für die Hochzeitstorte",
+      "category": "musik",
+      "status": "draft"
     }
   ]
 }

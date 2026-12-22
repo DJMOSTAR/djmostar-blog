@@ -184,6 +184,13 @@
       "retries": 0,
       "status": "done",
       "result": "nothing-to-publish"
+    },
+    "manual-51062850817": {
+      "firstAt": "2026-12-22T12:58:08.553Z",
+      "retries": 0,
+      "status": "done",
+      "result": "draft",
+      "progress": null
     }
   }
 }

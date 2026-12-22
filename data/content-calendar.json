@@ -552,8 +552,9 @@
         "Musik",
         "Planung"
       ],
-      "status": "planned",
-      "addedAt": "2026-11-26"
+      "status": "draft",
+      "addedAt": "2026-11-26",
+      "slug": "musik-hochzeitstorte-soundtrack-zwischen-tanzrunden"
     }
   ]
 }
