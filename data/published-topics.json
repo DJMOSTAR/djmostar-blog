@@ -90,6 +90,13 @@
       "primaryKeyword": "Musik für die Hochzeitstorte",
       "category": "musik",
       "status": "published"
+    },
+    {
+      "title": "Eröffnungstanz Hochzeit: Wer tanzt mit wem? Varianten für Eltern, Trauzeugen und Patchwork",
+      "slug": "eroeffnungstanz-hochzeit-wer-tanzt-mit-wem",
+      "primaryKeyword": "Eröffnungstanz Hochzeit",
+      "category": "hochzeit",
+      "status": "draft"
     }
   ]
 }

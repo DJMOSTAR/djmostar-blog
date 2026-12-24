@@ -435,8 +435,9 @@
         "Planung",
         "Musik"
       ],
-      "status": "planned",
-      "addedAt": "2026-11-26"
+      "status": "draft",
+      "addedAt": "2026-11-26",
+      "slug": "eroeffnungstanz-hochzeit-wer-tanzt-mit-wem"
     },
     {
       "title": "Hochzeit Ideen für Gäste: Kleine Momente, die die Tanzfläche füllen, bevor sie offen ist",

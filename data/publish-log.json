@@ -460,6 +460,32 @@
       "slug": "musik-hochzeitstorte-soundtrack-zwischen-tanzrunden",
       "category": "musik",
       "pr": 39
+    },
+    {
+      "at": "2026-12-24T13:47:56.096Z",
+      "type": "draft",
+      "slot": "generate-2026-12-24",
+      "title": "Eröffnungstanz Hochzeit: Wer tanzt mit wem? Varianten für Eltern, Trauzeugen und Patchwork",
+      "slug": "eroeffnungstanz-hochzeit-wer-tanzt-mit-wem",
+      "category": "hochzeit",
+      "attempts": 2,
+      "usage": {
+        "steps": 2,
+        "inputTokens": 12,
+        "outputTokens": 14485
+      }
+    },
+    {
+      "at": "2026-12-24T13:47:56.096Z",
+      "type": "retries",
+      "slot": "generate-2026-12-24",
+      "outcome": "passed",
+      "attempts": 2,
+      "failedAttempts": 1,
+      "stepRetries": 0,
+      "reasons": [
+        "Link nicht erreichbar (fetch failed): https://www.hamburg.de/"
+      ]
     }
   ]
 }

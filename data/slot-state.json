@@ -193,9 +193,11 @@
       "progress": null
     },
     "generate-2026-12-24": {
-      "status": "dispatched",
       "firstAt": "2026-12-24T13:45:09.375Z",
-      "retries": 0
+      "retries": 0,
+      "status": "done",
+      "result": "draft",
+      "progress": null
     }
   }
 }
