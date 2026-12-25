@@ -486,6 +486,15 @@
       "reasons": [
         "Link nicht erreichbar (fetch failed): https://www.hamburg.de/"
       ]
+    },
+    {
+      "at": "2026-12-25T13:40:51.345Z",
+      "type": "published",
+      "slot": "publish-2026-12-25",
+      "title": "Eröffnungstanz Hochzeit: Wer tanzt mit wem? Varianten für Eltern, Trauzeugen und Patchwork",
+      "slug": "eroeffnungstanz-hochzeit-wer-tanzt-mit-wem",
+      "category": "hochzeit",
+      "pr": 41
     }
   ]
 }
