@@ -10,7 +10,7 @@ tags:
   - Eröffnungstanz
   - Planung
   - Hamburg
-date: '2026-12-24'
+date: 2026-12-25
 primaryKeyword: Eröffnungstanz Hochzeit
 secondaryKeywords:
   - eröffnungstanz hochzeit wer tanzt mit wem
