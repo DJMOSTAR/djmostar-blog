@@ -97,6 +97,13 @@
       "primaryKeyword": "Eröffnungstanz Hochzeit",
       "category": "hochzeit",
       "status": "published"
+    },
+    {
+      "title": "Hochzeit Ideen für Gäste: Kleine Momente, die die Tanzfläche füllen, bevor sie offen ist",
+      "slug": "hochzeit-ideen-fuer-gaeste-tanzflaeche-fuellen",
+      "primaryKeyword": "Hochzeit Ideen für Gäste",
+      "category": "hochzeit",
+      "status": "draft"
     }
   ]
 }

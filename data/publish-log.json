@@ -495,6 +495,33 @@
       "slug": "eroeffnungstanz-hochzeit-wer-tanzt-mit-wem",
       "category": "hochzeit",
       "pr": 41
+    },
+    {
+      "at": "2026-12-28T08:04:55.765Z",
+      "type": "draft",
+      "slot": "generate-2026-12-28",
+      "title": "Hochzeit Ideen für Gäste: Kleine Momente, die die Tanzfläche füllen, bevor sie offen ist",
+      "slug": "hochzeit-ideen-fuer-gaeste-tanzflaeche-fuellen",
+      "category": "hochzeit",
+      "attempts": 2,
+      "usage": {
+        "steps": 2,
+        "inputTokens": 12,
+        "outputTokens": 14443
+      }
+    },
+    {
+      "at": "2026-12-28T08:04:55.765Z",
+      "type": "retries",
+      "slot": "generate-2026-12-28",
+      "outcome": "passed",
+      "attempts": 2,
+      "failedAttempts": 1,
+      "stepRetries": 0,
+      "reasons": [
+        "\"Hochzeits-DJ\" mit Bindestrich: \"hochzeits-dj\"",
+        "Text zu ähnlich zu \"Musik für die Hochzeitstorte: Der Soundtrack zwischen den Tanzrunden\" (0.57)"
+      ]
     }
   ]
 }
