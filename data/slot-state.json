@@ -204,6 +204,11 @@
       "retries": 0,
       "status": "done",
       "result": "published"
+    },
+    "generate-2026-12-28": {
+      "status": "dispatched",
+      "firstAt": "2026-12-28T08:01:58.016Z",
+      "retries": 0
     }
   }
 }
