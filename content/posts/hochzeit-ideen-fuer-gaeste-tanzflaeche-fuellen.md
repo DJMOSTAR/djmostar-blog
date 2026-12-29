@@ -11,7 +11,7 @@ tags:
   - Musik
   - Eröffnungstanz
   - Gästewünsche
-date: '2026-12-28'
+date: 2026-12-29
 primaryKeyword: Hochzeit Ideen für Gäste
 secondaryKeywords:
   - hochzeit ideen gäste unterhaltung
