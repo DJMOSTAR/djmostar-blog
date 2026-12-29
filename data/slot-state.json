@@ -213,9 +213,10 @@
       "progress": null
     },
     "publish-2026-12-29": {
-      "status": "dispatched",
       "firstAt": "2026-12-29T10:51:17.749Z",
-      "retries": 0
+      "retries": 0,
+      "status": "done",
+      "result": "published"
     }
   }
 }
