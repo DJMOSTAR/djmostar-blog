@@ -219,9 +219,11 @@
       "result": "published"
     },
     "generate-2026-12-31": {
-      "status": "dispatched",
       "firstAt": "2026-12-31T10:43:58.216Z",
-      "retries": 0
+      "retries": 0,
+      "status": "done",
+      "result": "draft",
+      "progress": null
     }
   }
 }
