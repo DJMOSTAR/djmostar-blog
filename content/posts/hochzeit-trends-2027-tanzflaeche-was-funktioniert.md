@@ -11,7 +11,7 @@ tags:
   - Musik
   - Gästewünsche
   - Hamburg
-date: '2026-12-31'
+date: 2027-01-01
 primaryKeyword: Hochzeit Trends 2027
 secondaryKeywords:
   - deko trends hochzeit 2027
