@@ -224,6 +224,11 @@
       "status": "done",
       "result": "draft",
       "progress": null
+    },
+    "report-2027-01": {
+      "status": "dispatched",
+      "firstAt": "2027-01-01T08:10:55.228Z",
+      "retries": 0
     }
   }
 }
